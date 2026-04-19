@@ -1,0 +1,155 @@
+▶ Resume-only mode: skipping scrape and scoring, continuing pending outreach
+Scraped 0 total listings
+0 new jobs after dedup
+2026-04-12 02:09:08,570 [INFO] outreachos.core.sender: Loaded 2 Gmail account(s)
+2026-04-12 02:09:12,955 [WARNING] outreachos.core.linkedin_connect: LinkedIn session not found or expired. Opening browser for manual login. Log in, then press ENTER here.
+2026-04-12 02:09:24,008 [INFO] outreachos.core.linkedin_connect: LinkedIn: auto-filled credentials, waiting for 2FA/captcha if any...
+>>> Complete LinkedIn login in the browser, then press ENTER to continue...
+2026-04-12 02:09:29,804 [INFO] outreachos.core.linkedin_connect: LinkedIn: login successful, session saved
+2026-04-12 02:09:36,618 [INFO] outreachos.core.linkedin_connect: LinkedIn parser found 2 raw profile links
+2026-04-12 02:09:36,640 [INFO] outreachos.core.linkedin_connect: LinkedIn named search 'Kelsey McQueen' at 'Fuku' yielded 1 visible candidates
+2026-04-12 02:09:36,640 [INFO] outreachos.core.linkedin_connect: LinkedIn: matched known contact 'Kelsey McQueen' at 'Fuku'
+2026-04-12 02:09:39,454 [INFO] outreachos.core.linkedin_drafter: LinkedIn drafts ready for 'Full Stack Developer Team Lead-WFH/Remote' @ Fuku | note=300chars
+2026-04-12 02:09:47,260 [WARNING] outreachos.core.linkedin_connect: Connect dialog not found at https://www.linkedin.com/in/kelseymcqueen/ — aborting safely
+2026-04-12 02:10:00,741 [INFO] outreachos.core.linkedin_connect: LinkedIn parser found 2 raw profile links
+2026-04-12 02:10:00,766 [INFO] outreachos.core.linkedin_connect: LinkedIn named search 'Laura Ronnfeldt' at 'FedEx' yielded 1 visible candidates
+2026-04-12 02:10:00,766 [INFO] outreachos.core.linkedin_connect: LinkedIn: matched known contact 'Laura Ronnfeldt' at 'FedEx'
+2026-04-12 02:10:03,779 [INFO] outreachos.core.linkedin_drafter: LinkedIn drafts ready for 'Full Stack Developer I' @ FedEx | note=221chars
+2026-04-12 02:10:39,221 [ERROR] outreachos.core.linkedin_connect: Connection request failed for https://www.linkedin.com/in/laura-ronnfeldt-981b9548/: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="More").first
+  -     - locator resolved to <button type="button" aria-label="More" aria-expanded="false" componentkey="34081c6d-b8fa-4e18-b457-980decaa29ec" class="ed8cd766 b6e0be81 _12ea19da _09f0177c _364ee518 _9affe453 e36bfeef e1d821ae _6a1b7f43 ffa3c8c5 _15d55a04 c4d263fc _5c913785">…</button>
+  -   - attempting click action
+  -     2 × waiting for element to be visible, enabled and stable
+  -       - element is visible, enabled and stable
+  -       - scrolling into view if needed
+  -       - done scrolling
+  -       - <nav class="e1b7b0da _3d214a26">…</nav> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -     - retrying click action
+  -     - waiting 20ms
+  -     2 × waiting for element to be visible, enabled and stable
+  -       - element is visible, enabled and stable
+  -       - scrolling into view if needed
+  -       - done scrolling
+  -       - <nav class="e1b7b0da _3d214a26">…</nav> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -     - retrying click action
+  -       - waiting 100ms
+  -     52 × waiting for element to be visible, enabled and stable
+  -        - element is visible, enabled and stable
+  -        - scrolling into view if needed
+  -        - done scrolling
+  -        - <nav class="e1b7b0da _3d214a26">…</nav> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -      - retrying click action
+  -        - waiting 500ms
+  -     - waiting for element to be visible, enabled and stable
+
+2026-04-12 02:10:48,914 [INFO] outreachos.core.linkedin_connect: LinkedIn parser found 16 raw profile links
+2026-04-12 02:10:49,079 [INFO] outreachos.core.linkedin_connect: LinkedIn named search 'Mohd Adnan' at 'Apple' yielded 8 visible candidates
+2026-04-12 02:10:49,079 [INFO] outreachos.core.linkedin_connect: LinkedIn: matched known contact 'Mohd Adnan' at 'Apple'
+2026-04-12 02:10:51,697 [INFO] outreachos.core.linkedin_drafter: LinkedIn drafts ready for 'Full Stack Developer Apple Ads' @ Apple | note=247chars
+2026-04-12 02:11:28,100 [ERROR] outreachos.core.linkedin_connect: Connection request failed for https://www.linkedin.com/in/mohd-adnan-004b99162/: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Connect").first
+  -     - locator resolved to <a aria-disabled="false" aria-label="Invite Mohd Adnan to connect" componentkey="ed8493f5-db91-4ef2-9467-a26f77c5bf97" href="/preload/custom-invite/?vanityName=mohd-adnan-004b99162" class="ed8cd766 b6e0be81 _12ea19da _09f0177c _364ee518 _9affe453 e36bfeef e1d821ae _6a1b7f43 ffa3c8c5 _15d55a04 c4d263fc _5c913785">…</a>
+  -   - attempting click action
+  -     2 × waiting for element to be visible, enabled and stable
+  -       - element is visible, enabled and stable
+  -       - scrolling into view if needed
+  -       - done scrolling
+  -       - <svg width="24" role="img" height="24" aria-label="" aria-hidden="true" viewBox="0 0 24 24" data-token-id="673" data-supported-dps="24x24" id="premium-chip-v2-medium" class="_9d85abb2 _588cc170" xmlns="http://www.w3.org/2000/svg">…</svg> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -     - retrying click action
+  -     - waiting 20ms
+  -     2 × waiting for element to be visible, enabled and stable
+  -       - element is visible, enabled and stable
+  -       - scrolling into view if needed
+  -       - done scrolling
+  -       - <svg width="24" role="img" height="24" aria-label="" aria-hidden="true" viewBox="0 0 24 24" data-token-id="673" data-supported-dps="24x24" id="premium-chip-v2-medium" class="_9d85abb2 _588cc170" xmlns="http://www.w3.org/2000/svg">…</svg> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -     - retrying click action
+  -       - waiting 100ms
+  -     52 × waiting for element to be visible, enabled and stable
+  -        - element is visible, enabled and stable
+  -        - scrolling into view if needed
+  -        - done scrolling
+  -        - <svg width="24" role="img" height="24" aria-label="" aria-hidden="true" viewBox="0 0 24 24" data-token-id="673" data-supported-dps="24x24" id="premium-chip-v2-medium" class="_9d85abb2 _588cc170" xmlns="http://www.w3.org/2000/svg">…</svg> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -      - retrying click action
+  -        - waiting 500ms
+  -     - waiting for element to be visible, enabled and stable
+
+2026-04-12 02:11:37,505 [INFO] outreachos.core.linkedin_connect: LinkedIn parser found 2 raw profile links
+2026-04-12 02:11:37,533 [INFO] outreachos.core.linkedin_connect: LinkedIn named search 'Erika Cortés' at 'Capgemini' yielded 1 visible candidates
+2026-04-12 02:11:37,533 [INFO] outreachos.core.linkedin_connect: LinkedIn: matched known contact 'Erika Cortés' at 'Capgemini'
+2026-04-12 02:11:40,150 [INFO] outreachos.core.linkedin_drafter: LinkedIn drafts ready for 'Fullstack Developer' @ Capgemini | note=212chars
+2026-04-12 02:12:17,333 [ERROR] outreachos.core.linkedin_connect: Connection request failed for https://www.linkedin.com/in/erika-cort%C3%A9s-8a51771b6/: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="More").first
+  -     - locator resolved to <button type="button" aria-label="More" aria-expanded="false" componentkey="067f39c2-509e-4c70-860f-004524b8c8f0" class="ed8cd766 b6e0be81 _12ea19da _09f0177c _364ee518 _9affe453 e36bfeef e1d821ae _6a1b7f43 ffa3c8c5 _15d55a04 c4d263fc _5c913785">…</button>
+  -   - attempting click action
+  -     2 × waiting for element to be visible, enabled and stable
+  -       - element is visible, enabled and stable
+  -       - scrolling into view if needed
+  -       - done scrolling
+  -       - <button aria-expanded="false" class="_201515e0 _23d969a5 c4d263fc _12ea19da _09f0177c _23fd8694 _19054258 _872222c9 c1619968 _9affe453 b3e15679 e8998b54 _6c690100 d6f57236 _5c913785 e5c4bf67 e36bfeef _8989a379">…</button> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -     - retrying click action
+  -     - waiting 20ms
+  -     2 × waiting for element to be visible, enabled and stable
+  -       - element is visible, enabled and stable
+  -       - scrolling into view if needed
+  -       - done scrolling
+  -       - <button aria-expanded="false" class="_201515e0 _23d969a5 c4d263fc _12ea19da _09f0177c _23fd8694 _19054258 _872222c9 c1619968 _9affe453 b3e15679 e8998b54 _6c690100 d6f57236 _5c913785 e5c4bf67 e36bfeef _8989a379">…</button> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -     - retrying click action
+  -       - waiting 100ms
+  -     53 × waiting for element to be visible, enabled and stable
+  -        - element is visible, enabled and stable
+  -        - scrolling into view if needed
+  -        - done scrolling
+  -        - <button aria-expanded="false" class="_201515e0 _23d969a5 c4d263fc _12ea19da _09f0177c _23fd8694 _19054258 _872222c9 c1619968 _9affe453 b3e15679 e8998b54 _6c690100 d6f57236 _5c913785 e5c4bf67 e36bfeef _8989a379">…</button> from <div class="_86d16397">…</div> subtree intercepts pointer events
+  -      - retrying click action
+  -        - waiting 500ms
+
+2026-04-12 02:12:28,739 [INFO] outreachos.core.linkedin_connect: LinkedIn parser found 22 raw profile links
+2026-04-12 02:12:28,938 [INFO] outreachos.core.linkedin_connect: LinkedIn named search 'Naveen Kumar' at 'Indium Software' yielded 12 visible candidates
+2026-04-12 02:12:28,938 [INFO] outreachos.core.linkedin_connect: LinkedIn: matched known contact 'Naveen Kumar' at 'Indium Software'
+2026-04-12 02:12:31,470 [INFO] outreachos.core.linkedin_drafter: LinkedIn drafts ready for 'Full Stack Developer' @ Indium Software | note=229chars
+2026-04-12 02:12:38,958 [WARNING] outreachos.core.linkedin_connect: Connect dialog not found at https://www.linkedin.com/in/naveen-kumar-m-63b183219/ — aborting safely
+2026-04-12 02:12:51,797 [INFO] outreachos.core.linkedin_connect: LinkedIn parser found 2 raw profile links
+2026-04-12 02:12:51,819 [INFO] outreachos.core.linkedin_connect: LinkedIn named search 'Jeffania Deny' at 'Cognizant' yielded 1 visible candidates
+2026-04-12 02:12:51,819 [INFO] outreachos.core.linkedin_connect: LinkedIn: matched known contact 'Jeffania Deny' at 'Cognizant'
+2026-04-12 02:12:54,499 [INFO] outreachos.core.linkedin_drafter: LinkedIn drafts ready for 'Full stack Developers (React+Python)' @ Cognizant | note=300chars
+2026-04-12 02:13:03,382 [WARNING] outreachos.core.linkedin_connect: Connect dialog not found at https://www.linkedin.com/in/jeffania-deny-8a1953154/ — aborting safely
+^C^CTraceback (most recent call last):
+  File "/Users/increscotechnologysolutionsprivatelimited/private/OutreachOS/outreachos/pipeline.py", line 58, in _run_in_worker_thread
+    return executor.submit(fn, *args, **kwargs).result()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 355, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/increscotechnologysolutionsprivatelimited/private/OutreachOS/outreachos/pipeline.py", line 601, in <module>
+    main()
+  File "/Users/increscotechnologysolutionsprivatelimited/private/OutreachOS/outreachos/pipeline.py", line 596, in main
+    stats = run_pipeline(cfg, store)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/increscotechnologysolutionsprivatelimited/private/OutreachOS/outreachos/pipeline.py", line 430, in run_pipeline
+    li_results = _run_in_worker_thread(
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/increscotechnologysolutionsprivatelimited/private/OutreachOS/outreachos/pipeline.py", line 57, in _run_in_worker_thread
+    with ThreadPoolExecutor(max_workers=1) as executor:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 647, in __exit__
+    self.shutdown(wait=True)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 239, in shutdown
+    t.join()
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 1149, in join
+    self._wait_for_tstate_lock()
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 1169, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+increscotechnologysolutionsprivatelimited@Increscos-MacBook-Air-4 OutreachOS % 

@@ -1,0 +1,123 @@
+job_search:
+  keywords:
+    - "full stack developer"
+    - "software developer"
+    - "backend developer"
+    - "react developer"
+    - "python developer"
+  locations:
+    remote:
+      - "Remote"
+      - "Work from home"
+    onsite:
+      - "Hyderabad"
+  experience_min_years: 2
+  experience_max_years: 4
+  employment_type: "full_time"
+  fit_score_threshold: 60
+
+sources:
+  linkedin:
+    enabled: true
+    max_jobs_per_run: 30
+  indeed:
+    enabled: true
+    max_jobs_per_run: 20
+  naukri:
+    enabled: true
+    max_jobs_per_run: 20
+
+# ── Feature B: Hot Job Prioritizer ───────────────────────────────────────────
+hot_jobs:
+  # A job is HOT if it has ≤ this many applicants AND was posted within N hours
+  # Raised from 25→100 so more LinkedIn jobs qualify for Easy Apply
+  applicant_threshold: 100
+  posted_within_hours: 72
+  # Max Easy Apply submissions per day (LinkedIn flags excessive volume)
+  easy_apply_daily_limit: 20
+  easy_apply_delay_min_sec: 5
+  easy_apply_delay_max_sec: 12
+
+# ── Feature C: ATS Direct Apply ──────────────────────────────────────────────
+ats_direct:
+  enabled: true
+  # Add company slugs here — the part after boards.greenhouse.io/ or jobs.lever.co/
+  # Find slugs by visiting a company's careers page and checking the URL
+  greenhouse_companies:
+    # Indian companies (verified ✓)
+    - "groww"          # Indian fintech — 15 jobs ✓
+    - "postman"        # API platform, India office — 105 jobs ✓
+    - "agoda"          # Travel tech, hires from India — 274 jobs ✓
+    # Global remote-friendly (verified ✓ — filter by location in pipeline)
+    - "gitlab"         # Fully remote — 181 jobs ✓
+    - "elastic"        # India office + remote — 207 jobs ✓
+    - "cloudflare"     # Hires India SWEs — 507 jobs ✓
+    - "stripe"         # Hires India SWEs — 485 jobs ✓
+    - "twilio"         # India office — 127 jobs ✓
+    - "intercom"       # Remote — 185 jobs ✓
+    - "figma"          # Remote — 157 jobs ✓
+    - "coinbase"       # Remote — 161 jobs ✓
+    - "webflow"        # Remote — 52 jobs ✓
+    - "mixpanel"       # Remote — 50 jobs ✓
+    - "mozilla"        # Fully remote — 96 jobs ✓
+    - "mercury"        # Remote — 59 jobs ✓
+    - "brex"           # Remote — 262 jobs ✓
+    - "lattice"        # Remote — 15 jobs ✓
+    - "wikimedia"      # Fully remote — 33 jobs ✓
+  lever_companies: []  # None verified — Lever slugs are hard to confirm without manual lookup
+  ashby_companies:
+    # Indian companies
+    - "setu"           # Indian fintech infra
+    - "fi"             # Fi Money, Indian neobank
+    - "smallcase"      # Indian investment platform
+    # Global remote on Ashby
+    - "linear"         # Project mgmt, remote
+    - "loom"           # Video tool, remote
+  max_jobs_per_run: 15
+  # Your resume PDF must be at this path for ATS upload
+  resume_pdf: "config/resume.pdf"
+
+# ── Feature E: Referral Finder ────────────────────────────────────────────────
+referral:
+  enabled: true
+  daily_limit: 5              # max referral messages per day
+  max_connections_per_company: 2  # how many connections to contact per company
+
+# ── Feature F: Auto Follow-Up ─────────────────────────────────────────────────
+follow_up:
+  first_follow_up_days: 7    # send follow-up if no response after N days
+  ghost_days: 14             # mark as ghosted after N days of total silence
+
+# ── Email (2 accounts, 50/day) ────────────────────────────────────────────────
+email:
+  from_name: "Devadatta Anuragh Gaje"
+  daily_limit_per_account: 25
+  daily_limit_total: 50
+  delay_between_emails_sec: 120
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+
+# ── LinkedIn (connection requests) ────────────────────────────────────────────
+linkedin:
+  enabled: true
+  daily_connection_limit: 15
+  action_delay_min: 3
+  action_delay_max: 8
+  session_dir: "data/linkedin_session"
+  max_recruiters_per_company: 2
+
+# ── Feature J: ATS Keyword Scorer ─────────────────────────────────────────────
+ats_scorer:
+  enabled: true
+  low_match_threshold: 60    # below this → generate highlights paragraph
+
+# ── Personal details (used in ATS forms) ──────────────────────────────────────
+personal:
+  phone: "+918019316662"
+  expected_salary_inr: 1200000   # 12 LPA
+  years_of_experience: 2
+
+# ── Scheduler ─────────────────────────────────────────────────────────────────
+schedule:
+  pipeline_interval_hours: 4    # main pipeline (scrape + score + apply + email)
+  followup_time: "09:00"        # daily follow-up check at 9am IST

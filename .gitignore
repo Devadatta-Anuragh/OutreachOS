@@ -1,0 +1,16 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+logs/
+data/
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+uv.lock
+*.pem
+*.key
+token.json
+credentials.json
